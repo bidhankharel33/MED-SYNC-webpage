@@ -58,7 +58,7 @@ button{font:inherit;font-weight:700;cursor:pointer}
 <body>
 <header>
   <div class="wrap top">
-    <a class="brand" href="MED-SYNC.html" aria-label="MED-SYNC home">
+    <a class="brand" href="index.html" aria-label="MED-SYNC home">
       <img class="brand-logo" src="MED-SYNC-logo.png" alt="">
     </a>
     <label><span class="sr-only" data-i="language"></span>
@@ -348,7 +348,7 @@ function finishLogin(profile, identifier, isPatient, status){
     message += " "+text("storage");
   }
   status.textContent = message;
-  window.setTimeout(() => window.location.assign("MED-SYNC.html"), 700);
+  window.setTimeout(() => window.location.assign("index.html"), 700);
 }
 async function validateAndExplain(form, statusId, isPatient){
   const status = document.getElementById(statusId);
