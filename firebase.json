@@ -1,0 +1,31 @@
+{
+  "database": {
+    "rules": "database.rules.json"
+  },
+  "hosting": {
+    "target": "medsync-website",
+    "public": ".",
+    "rewrites": [
+      {
+        "source": "/",
+        "destination": "/MED-SYNC-login.html"
+      }
+    ],
+    "redirects": [
+      {
+        "source": "/login",
+        "destination": "/MED-SYNC-login.html",
+        "type": 302
+      }
+    ],
+    "ignore": [
+      "firebase.json",
+      "README.md",
+      "database.rules.json",
+      "FIREBASE_SETUP.md",
+      "**/.*",
+      "**/node_modules/**",
+      "functions/**"
+    ]
+  }
+}
