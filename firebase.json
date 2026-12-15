@@ -5,13 +5,12 @@
   "hosting": {
     "target": "medsync-website",
     "public": ".",
-    "rewrites": [
+    "redirects": [
       {
         "source": "/",
-        "destination": "/MED-SYNC-login.html"
-      }
-    ],
-    "redirects": [
+        "destination": "/MED-SYNC-login.html",
+        "type": 302
+      },
       {
         "source": "/login",
         "destination": "/MED-SYNC-login.html",
